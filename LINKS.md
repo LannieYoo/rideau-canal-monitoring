@@ -21,4 +21,4 @@
 
 ## Demo
 
-- **Video Demo:** VIDEO_LINK_TO_BE_ADDED
+- **Video Demo:** https://youtu.be/F1jjujE43lU

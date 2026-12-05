@@ -2,6 +2,8 @@
 
 A real-time data streaming system that monitors ice conditions at three locations on the Rideau Canal Skateway. Simulated IoT sensors send readings to Azure IoT Hub, Azure Stream Analytics summarizes them every 5 minutes, the results are stored in Azure Cosmos DB and Azure Blob Storage, and a web dashboard on Azure App Service shows the current safety status.
 
+**Video demonstration:** https://youtu.be/F1jjujE43lU
+
 ![Dashboard on Azure App Service](screenshots/08-dashboard-azure.png)
 
 ## Student Information
@@ -189,7 +191,7 @@ The Azure resources are deleted after the demo video is recorded, so the live li
 
 ## Video Demonstration
 
-VIDEO_LINK_TO_BE_ADDED
+Video demonstration on YouTube (unlisted, about 10 minutes): https://youtu.be/F1jjujE43lU
 
 ## Setup Instructions
 
